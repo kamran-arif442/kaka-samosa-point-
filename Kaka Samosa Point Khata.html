@@ -1,0 +1,370 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kaka Samosa Point Khata</title>
+<meta name="claude:search" content="Kaka Samosa Point: a shared daily khata for a food shop selling samosa, pakora, jalebi and naan. Enter sales and expenses, see profit and loss by day, week or month, and download PDF or Excel reports. Roman Urdu labels.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap');
+:root{box-sizing:border-box;color-scheme:light;--side:#0052CC;--navy:#0052CC;--bg:#FFFFFF;--card:#FFFFFF;--acc:#1F6FE5;--good:#1E8A55;--bad:#D23F3F;--ink:#111111;--mut:#6B7280;--line:#E8E8EA;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--side)}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Poppins,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);color:#FFFFFF}.stick{position:sticky;top:env(safe-area-inset-top,0px)}
+header{text-align:center;padding:22px 12px 16px;border-bottom:1px solid var(--navy)}header h1{margin:0;font-size:19px;font-weight:600}header p{margin:4px 0 0;font-size:12px;color:#aab5b1}
+header .w{display:inline-block;animation:up .5s both}
+#nav{display:flex;flex-direction:column;padding:10px 0;gap:2px}
+button,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:9px 12px}
+button{cursor:pointer}button:hover{border-color:var(--acc)}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+button.on,button.go{background:var(--acc);border-color:var(--acc);color:#fff}
+#nav button{display:flex;align-items:center;gap:10px;background:none;border:0;border-inline-start:3px solid transparent;border-radius:0;color:#cbd3d0;text-align:start;padding:11px 18px}
+#nav button.on,#nav button:hover{background:var(--navy);color:#fff}#nav button.on{border-inline-start-color:var(--acc)}
+svg:not(.line){width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6}
+main{width:100%;max-width:1100px;margin:auto;padding:18px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.period{align-items:center}.period .langs{margin:0 auto 0 0}
+.period{justify-content:flex-end;border-bottom:1px solid var(--line);padding-bottom:12px}
+h2{font-size:15px;font-weight:600;margin:22px 0 10px}small,label{color:var(--mut)}label input{width:100%;margin-top:4px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-inline-start:3px solid var(--line);border-radius:4px;padding:14px}.c b{display:block;font-size:21px;font-weight:600;margin-top:4px}
+.c.rev{border-inline-start-color:var(--navy)}.c.exp{border-inline-start-color:var(--acc)}.c.gp,.c.np{border-inline-start-color:var(--good)}.c.np{background:#f7f9f6}
+.neg{color:var(--bad)}
+.hero{background:var(--navy);color:#fff;border-radius:4px;border-top:3px solid var(--good);padding:18px}.hero.loss{border-top-color:var(--bad)}.hero b{display:block;font-size:34px;font-weight:600}
+.meter{height:6px;background:#ffffff26;margin:10px 0}.meter i{display:block;height:100%;background:var(--acc)}
+.quick{display:flex;gap:10px;margin-top:10px}.quick button{flex:1;padding:12px;font-weight:600}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:4px;background:var(--card)}table{width:100%;border-collapse:collapse}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}td:first-child,th:first-child{text-align:start}
+th{background:var(--navy);color:#fff;font-weight:500;font-size:12px}tr:nth-child(odd) td{background:#faf9f5}tr:last-child td{border-bottom:0}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px}.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px}.legend i{display:inline-block;width:10px;height:10px;margin-inline-end:5px}
+.cols{display:flex;gap:8px;margin-top:12px;overflow-x:auto}.col{flex:1;min-width:44px;text-align:center;font-size:11px;color:var(--mut)}.col div{display:flex;align-items:flex-end;justify-content:center;gap:2px;height:150px;border-bottom:1px solid var(--line)}.col div i{width:8px}
+.s1{background:var(--navy)}.s2{background:var(--acc)}.s3{background:#9DB5A6}.s4{background:var(--good)}.s5{background:var(--bad)}
+#msg{color:var(--bad);min-height:1.5em}
+.in .c,.in .hero{animation:up .4s both}.in .col i{animation:grow .7s both;transform-origin:bottom}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}@keyframes grow{from{transform:scaleY(0)}}
+[dir=rtl] body,[dir=rtl] button,[dir=rtl] input,[dir=rtl] select{font-family:Poppins,'Noto Nastaliq Urdu',serif;line-height:2.1}
+@media(max-width:860px){.app{display:block}.stick{position:static}header{padding:14px}#nav{flex-direction:row;overflow-x:auto;padding:0}#nav button{white-space:nowrap;border-inline-start:0;border-bottom:3px solid transparent;padding:10px 14px}#nav button.on{border-bottom-color:var(--acc)}main{padding:12px}.period{justify-content:center}.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+:root{--card:#F6F6F6;--grad:linear-gradient(180deg,#0052CC,#4C9AFF);background:#fff}
+.app{display:block;max-width:1200px;margin:auto}main{max-width:none;padding:12px 18px}
+aside{background:none;color:var(--ink);padding:14px 18px 0}.stick{position:static;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:var(--card);border-radius:28px;padding:10px 16px}
+header{border:0;padding:0 6px}header h1{font-size:18px;font-weight:700}header p{color:var(--mut)}
+#nav{flex-direction:row;flex-wrap:wrap;padding:0;gap:4px;overflow:visible}
+#nav button,#nav button.on,#nav button:hover{border:0;border-radius:99px;padding:8px 14px;color:var(--ink);background:none}#nav button:hover{background:#e9f1ff}#nav button.on{background:var(--grad);color:#fff}
+button,input,select{border-radius:99px}button.on,button.go{background:var(--grad);border-color:transparent}input,select{background:var(--card)}
+.title{margin:8px 0 14px}.title h2{font-size:36px;font-weight:600;margin:0;letter-spacing:-.02em}
+.c,.chart,.wrap{border:0;border-radius:18px;background:var(--card)}.c{padding:18px}.c.np{background:var(--card)}.c b{font-size:24px}
+.kpis .c{position:relative}.kpis .c b{font-size:28px;margin:6px 0}.kpis .c:first-child{background:var(--grad);color:#fff}.kpis .c:first-child small{color:#fff}
+.ic{position:absolute;top:14px;inset-inline-end:14px;width:40px;height:40px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center}.c:first-child .ic{background:#fff;color:#0052CC}.c:nth-child(3) .ic{background:var(--grad)}
+.duo{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:16px}.duo .chart{padding:18px;min-width:0}
+.line{width:100%;height:auto;stroke-width:2}.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--mut)}
+.donut{width:170px;height:170px;border-radius:50%;margin:14px auto;display:grid;place-items:center}.donut::after{content:"";width:92px;height:92px;border-radius:50%;background:var(--card)}
+th{background:#e9f1ff;color:var(--ink)}td{background:var(--card)}tr:nth-child(odd) td{background:#fbfbfc}
+.s1{background:#0052CC}.s2{background:#4C9AFF}.s3{background:#B9D6FF}.s4{background:#1E8A55}
+@media(max-width:860px){.duo{grid-template-columns:1fr}aside{padding:8px 10px 0}.stick{justify-content:center;border-radius:22px}#nav{justify-content:center}#nav button{font-size:12px;padding:6px 10px}.title h2{font-size:27px}}
+.app{display:grid;grid-template-columns:210px minmax(0,1fr);direction:ltr}[dir=rtl] aside,[dir=rtl] main{direction:rtl}aside{padding:12px 0 12px 12px}
+.stick{position:sticky;top:calc(env(safe-area-inset-top,0px) + 12px);flex-direction:column;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;gap:14px;border-radius:22px;padding:16px 10px}
+#nav{flex-direction:column;flex-wrap:nowrap;justify-content:flex-start}#nav button,#nav button.on{width:100%;justify-content:flex-start;border-radius:14px}
+@media(max-width:860px){.app{grid-template-columns:82px minmax(0,1fr)}aside{padding:8px 0 8px 6px}main{padding:8px}.stick{padding:10px 4px;border-radius:16px}header h1{font-size:12px}header p{display:none}#nav button,#nav button.on{flex-direction:column;justify-content:center;gap:2px;font-size:10px;padding:8px 2px;white-space:normal;text-align:center}}
+#date{-webkit-appearance:none;appearance:none;color-scheme:light;color:#000;min-width:165px;padding-right:40px;background:#F6F6F6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4'%3E%3Cpath d='M4 5h16v16H4zM4 10h16M8 2v6M16 2v6'/%3E%3C/svg%3E") no-repeat right 12px center/20px}#date::-webkit-calendar-picker-indicator{opacity:0;cursor:pointer}
+#date{position:relative;cursor:pointer}#date::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0}
+textarea{width:100%;margin-top:4px;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;resize:vertical}td .note{display:block;max-width:240px;white-space:normal;overflow-wrap:anywhere}
+main{min-width:0}
+@media(max-width:600px){.app{grid-template-columns:66px minmax(0,1fr)}aside{padding:6px 0 6px 4px}main{padding:6px}
+.stick{top:6px;max-height:calc(100vh - 12px);overflow-y:auto;gap:8px;padding:8px 3px}header{padding:0}header h1{font-size:11px}#nav button,#nav button.on{font-size:9px;padding:7px 1px;overflow-wrap:anywhere}
+input,select,textarea{font-size:16px}.period{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}.period .langs{grid-column:1/-1;margin:0;gap:4px}.langs button{padding:5px 8px;font-size:12px}#date,#per{width:100%;min-width:0;padding-left:8px}#date{padding-right:32px;background-position:right 8px center}
+.title h2{font-size:22px}.grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}.grid.kpis{grid-template-columns:1fr}.c{padding:10px;min-width:0}.c b{font-size:18px;overflow-wrap:anywhere}.quick{flex-direction:column}.duo .chart{padding:10px}td,th{padding:8px;font-size:12px}td .note{min-width:110px}}
+@media(min-width:350px) and (max-width:600px){.grid.kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ic{width:28px;height:28px;top:8px;inset-inline-end:8px}.kpis .c b{font-size:19px;margin-top:14px}}
+</style>
+<div class="app"><aside><div class="stick"><header><h1>کاکا سموسہ پوائنٹ</h1><p>روزانہ کا کھاتہ، آسان حساب</p></header><nav id="nav"></nav></div></aside>
+<main><div class="row period" dir="ltr"><div class="row langs"><button data-l="roman">Roman Urdu</button><button data-l="en">English</button><button data-l="ur">اردو</button></div><input type="date" id="date"><select id="per"><option value="1">دن</option><option value="7">ہفتہ</option><option value="m">مہینہ</option><option value="a">سارا ریکارڈ</option></select></div><div id="msg" role="status">ڈیٹا لوڈ ہو رہا ہے…</div><div id="view"></div></main></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+<script>
+const P=[['samosa','سموسہ','عدد'],['pakora','پکوڑے','کلو'],['jalebi','جلیبی','کلو'],['naan','نان','عدد']];
+const RAW=[['ghee','گھی'],['cheeni','چینی'],['maida','میدہ'],['aloo','آلو'],['lakri','لکڑی']];
+const CASH=[['salad','سلاد'],['chicken','چکن'],['helper','مددگار (آیا تو 300)'],['misc','متفرق'],['other','دوسرے خرچے']];
+const BUY=[['b_raw','خام مال کی خریداری'],['b_masala','مصالحے کی خریداری'],['b_ketchup','کیچپ کی خریداری'],['b_raddi','ردی/شاپر کی خریداری']];
+const DEF={p_samosa:50,p_pakora:0,p_jalebi:0,p_naan:60,ghee:430,cheeni:140,maida:190,aloo:50,lakri:32.5,masala:1500,masalaDays:15,ketchup:350,ketchupDays:10,raddi:150,rent:4000,bill:1250,naanCost:32.5,naanSep:1,opening:0};
+const SL={p_samosa:'سموسہ قیمت فی عدد',p_pakora:'پکوڑا قیمت فی کلو',p_jalebi:'جلیبی قیمت فی کلو',p_naan:'نان قیمت فی عدد',ghee:'گھی فی کلو',cheeni:'چینی فی کلو',maida:'میدہ فی کلو',aloo:'آلو فی کلو',lakri:'لکڑی فی کلو',masala:'مصالحے کی خریداری (روپے)',masalaDays:'مصالحہ کتنے دن',ketchup:'کیچپ بوتل (روپے)',ketchupDays:'بوتل کتنے دن',raddi:'ردی ہفتہ وار (روپے)',rent:'ماہانہ کرایہ',bill:'بجلی کا ماہانہ اندازہ',naanCost:'نان لاگت فی عدد',naanSep:'نان لاگت الگ گنیں؟ (1=ہاں، 0=نہیں)',opening:'شروع کی نقد رقم'};
+/* recipe per 1 unit: assumptions, editable */
+const RC={samosa:{maida:1/31,ghee:.2/31,aloo:.1,cheeni:0,masalaRs:1.33},pakora:{maida:.5,ghee:.32,aloo:1,cheeni:0,masalaRs:10},jalebi:{maida:1/3.75,ghee:.32,aloo:0,cheeni:.5,masalaRs:0}};
+for(const p in RC)for(const k in RC[p])DEF['x_'+p+'_'+k]=+RC[p][k].toFixed(4);
+let S={...DEF},D={},M={},db,dl,tab=0,dirty={};
+const $=id=>document.getElementById(id),n=v=>+v||0,rs=v=>'\u2066Rs '+Math.round(v).toLocaleString('en-US')+'\u2069',sum=(a,f)=>a.reduce((t,x)=>t+f(x),0);
+const td=new Date().toLocaleDateString('en-CA');$('date').value=td;
+const rate=(d,k)=>n(d.r&&d.r[k]||S[k]);
+const avg=()=>S.masala/(S.masalaDays||1)+S.ketchup/(S.ketchupDays||1)+S.raddi/7;
+const days=m=>new Date(+m.slice(0,4),+m.slice(5,7),0).getDate();
+function calc(dt){const d=D[dt];const m=dt.slice(0,7);const o={dt,sales:0,raw:0,other:0,naan:0,avg:0,fix:(n(S.rent)+n(M[m]?.bill||S.bill))/days(m)};
+ if(!d){o.gross=o.net=o.fix=0;return o}
+ P.forEach(([k])=>o.sales+=n(d['s_'+k])*rate(d,'p_'+k));
+ RAW.forEach(([k])=>o.raw+=n(d[k])*rate(d,k));
+ o.naan=n(S.naanSep)?n(d.s_naan)*rate(d,'naanCost'):0;o.avg=avg();
+ o.other=sum(CASH,([k])=>n(d[k]))+o.avg;
+ o.gross=o.sales-o.raw-o.naan;o.net=o.gross-o.other-o.fix;return o}
+function range(){const t=$('date').value,p=$('per').value,all=Object.keys(D).sort();
+ if(p==='a')return all;if(p==='m')return all.filter(x=>x.startsWith(t.slice(0,7)));
+ const a=new Date(t+'T00:00Z');a.setUTCDate(a.getUTCDate()-(p-1));const f=a.toISOString().slice(0,10);return all.filter(x=>x>=f&&x<=t)}
+function totals(list){const r=list.map(calc),t={};['sales','raw','naan','other','fix','gross','net'].forEach(k=>t[k]=sum(r,x=>x[k]));
+ const p=$('per').value;if(p==='m'||p==='a'){const ms=[...new Set(list.map(x=>x.slice(0,7)))];t.fix=sum(ms,m=>n(S.rent)+n(M[m]?.bill||S.bill));t.net=t.gross-t.other-t.fix}return t}
+function unit(k){if(k==='naan')return n(S.naanCost);const x=f=>n(S['x_'+k+'_'+f]);return x('maida')*S.maida+x('ghee')*S.ghee+x('aloo')*S.aloo+x('cheeni')*S.cheeni+x('masalaRs')}
+const table=(h,rows)=>'<div class="wrap"><table><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table></div>';
+const card=(l,v,neg)=>`<div class="c ${/خام منافع/.test(l)?'gp':/خالص/.test(l)?'np':/خرچ|لاگت/.test(l)?'exp':/فروخت/.test(l)?'rev':''}"><small>${l}</small><b class="${neg?'neg':''}">${v}</b></div>`;
+function prodRows(l){return P.map(([k,name,u])=>{const q=sum(l,x=>n(D[x]['s_'+k])),s=sum(l,x=>n(D[x]['s_'+k])*rate(D[x],'p_'+k)),price=n(S['p_'+k]),c=unit(k);return{name,u,q,s,c,price,m:price-c,pr:s-q*c}})}
+function advice(l,t){const a=[],pr=prodRows(l);
+ pr.filter(p=>!p.price).forEach(p=>a.push(p.name+' کی قیمت ترتیبات میں لکھیں۔ اس کے بغیر منافع ادھورا ہے۔'));
+ const k=pr.filter(p=>p.price&&p.q).sort((a,b)=>b.pr-a.pr);if(k.length)a.push(`سب سے زیادہ کمائی: ${k[0].name}۔ سب سے کم: ${k[k.length-1].name}۔`);
+ a.push('فی یونٹ سب سے مہنگا: '+[...pr].sort((a,b)=>b.c-a.c)[0].name+'.');
+ pr.filter(p=>p.price&&p.m/p.price<.3).forEach(p=>a.push(p.name+': منافع 30% سے کم ہے، قیمت یا ترکیب دیکھیں۔'));
+ const ing=RAW.map(([k,x])=>[x,sum(l,d=>n(D[d][k])*rate(D[d],k))]).sort((a,b)=>b[1]-a[1]);
+ if(ing[0][1])a.push(`سب سے بڑا خام مال خرچہ: ${ing[0][0]} (${rs(ing[0][1])})۔`);
+ const mi=sum(l,d=>n(D[d].misc));if(mi>t.sales*.08)a.push('متفرق خرچہ فروخت کے 8% سے زیادہ ہے۔ ہر خرچہ نام سے لکھیں۔');
+ const lk=sum(l,d=>n(D[d].lakri))/(l.length||1);if(lk>27)a.push('لکڑی روزانہ 26.7 کلو کے اندازے سے زیادہ جل رہی ہے۔');
+ return '<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>'}
+function field(k,l,v){return `<label>${l}<input type="number" min="0" step="any" data-k="${k}" value="${v??''}"></label>`}
+let L='ur';try{L=localStorage.getItem('lang')||'ur'}catch(e){}
+const DICT=`کاکا سموسہ پوائنٹ|Kaka Samosa Point|Kaka Samosa Point
+روزانہ کا کھاتہ، آسان حساب|Rozana ka khata, aasaan hisaab|Daily shop accounts made easy
+سموسہ|Samosa|Samosa
+پکوڑے|Pakoray|Pakora
+پکوڑا|Pakora|Pakora
+جلیبی|Jalebi|Jalebi
+نان|Naan|Naan
+عدد|pc|pc
+کلو|KG|KG
+گھی|Ghee|Ghee
+چینی|Cheeni|Sugar
+میدہ|Maida|Flour
+آلو|Aloo|Potato
+لکڑی|Lakri|Firewood
+سلاد|Salad|Salad
+چکن|Chicken|Chicken
+مددگار (آیا تو 300)|Helper (aaya to 300)|Helper (300 if present)
+متفرق خرچہ فروخت کے 8% سے زیادہ ہے۔ ہر خرچہ نام سے لکھیں۔|Miscellaneous sales ke 8% se zyada hai. Har kharcha naam se likhein.|Miscellaneous is over 8% of sales. Note each expense by name.
+متفرق|Miscellaneous|Miscellaneous
+دوسرے خرچے|Doosre kharchay|Other expenses
+خام مال کی خریداری|Raw material khareedari|Raw material purchase
+مصالحے کی خریداری (روپے)|Masala khareedari (Rs)|Masala purchase (Rs)
+مصالحے کی خریداری|Masala khareedari|Masala purchase
+کیچپ کی خریداری|Ketchup khareedari|Ketchup purchase
+ردی/شاپر کی خریداری|Raddi/shaper khareedari|Paper and bags purchase
+سموسہ قیمت فی عدد|Samosa price per piece|Samosa price per piece
+پکوڑا قیمت فی کلو|Pakora price per KG|Pakora price per KG
+جلیبی قیمت فی کلو|Jalebi price per KG|Jalebi price per KG
+نان قیمت فی عدد|Naan price per piece|Naan price per piece
+گھی فی کلو|Ghee per KG|Ghee per KG
+چینی فی کلو|Cheeni per KG|Sugar per KG
+میدہ فی کلو|Maida per KG|Flour per KG
+آلو فی کلو|Aloo per KG|Potato per KG
+لکڑی فی کلو|Lakri per KG|Firewood per KG
+مصالحہ کتنے دن|Masala kitne din|Masala lasts (days)
+کیچپ بوتل (روپے)|Ketchup bottle (Rs)|Ketchup bottle (Rs)
+بوتل کتنے دن|Bottle kitne din|Bottle lasts (days)
+ردی ہفتہ وار (روپے)|Raddi haftawar (Rs)|Paper and bags weekly (Rs)
+ماہانہ کرایہ|Mahana kiraya|Monthly rent
+بجلی کا ماہانہ اندازہ|Bijli ka mahana andaza|Monthly electricity estimate
+نان لاگت فی عدد|Naan cost per piece|Naan cost per piece
+نان لاگت الگ گنیں؟ (1=ہاں، 0=نہیں)|Naan cost alag ginein? (1=haan, 0=nahi)|Count naan cost separately? (1=yes, 0=no)
+شروع کی نقد رقم|Shuru ka cash|Opening cash
+ کی قیمت ترتیبات میں لکھیں۔ اس کے بغیر منافع ادھورا ہے۔| ki price Settings mein likhein. Is ke baghair munafa adhoora hai.| price is missing. Add it in Settings, or profit is incomplete.
+سب سے زیادہ کمائی: |Sab se zyada kamai: |Top earner: 
+۔ سب سے کم: |. Sab se kam: |. Lowest: 
+فی یونٹ سب سے مہنگا: |Sab se mehnga per unit: |Highest cost per unit: 
+: منافع 30% سے کم ہے، قیمت یا ترکیب دیکھیں۔|: munafa 30% se kam hai, price ya recipe dekhein.|: margin is under 30%, check price or recipe.
+سب سے بڑا خام مال خرچہ: |Sab se bara raw material kharcha: |Biggest raw material cost: 
+لکڑی روزانہ 26.7 کلو کے اندازے سے زیادہ جل رہی ہے۔|Lakri rozana 26.7 KG ke andaze se zyada jal rahi hai.|Firewood use is above the estimated 26.7 KG a day.
+ڈیش بورڈ|Dashboard|Dashboard
+فروخت|Sales|Sales
+خرچہ|Kharcha|Expenses
+منافع|Munafa|Profit
+ریکارڈ|Record|Records
+ترتیبات|Settings|Settings
+رپورٹ (اوپر تاریخ اور مدت چنیں)|Report (upar date aur muddat chunein)|Reports (pick date and period above)
+رپورٹ|Report|Export
+محفوظ کریں|Save karein|Save
+اس دن کا حساب|Is din ka hisaab|This day
+اس دن کا ریکارڈ ابھی نہیں|Is din ka record abhi nahi|No record for this day yet
+تیاری کی لاگت|Tayari ki laagat|Production cost
+خام منافع|Gross profit|Gross profit
+خالص منافع (کرایہ و بجلی کے بعد)|Net profit (kiraya aur bijli ke baad)|Net profit (after rent and electricity)
+خالص منافع|Net profit|Net profit
+پچھلے دن سے فرق|Pichle din se farq|Change from previous day
+ریکارڈ نہیں|Record nahi|No record
+مہینہ|Mahina|Month
+کل خرچہ|Kul kharcha|Total expenses
+کرایہ|Kiraya|Rent
+بجلی|Bijli|Electricity
+ادا|Ada|Paid
+باقی|Baqi|Due
+نقد رقم (حساب سے)|Cash (hisaab se)|Cash (calculated)
+آخری 7 |Aakhri 7 |Last 7 
+تاریخ|Date|Date
+ کی | ki | 
+استعمال (کلو)|Istemaal (KG)|Used (KG)
+آج کے خرچے (روپے)|Aaj ke kharchay (Rs)|Today’s expenses (Rs)
+خریداری (صرف نقد حساب)|Khareedari (sirf cash hisaab)|Purchases (cash tracking only)
+مصالحے، کیچپ اور ردی کی روزانہ اوسط |Masala, ketchup aur raddi ka rozana average |Daily average for masala, ketchup and paper 
+ خود لگتی ہے۔| khud lagta hai.| is added automatically.
+ہر چیز کا منافع|Har product ka munafa|Profit by product
+چیز|Product|Item
+مقدار|Miqdar|Quantity
+لاگت فی یونٹ|Laagat per unit|Cost per unit
+منافع فی یونٹ|Munafa per unit|Profit per unit
+قیمت نہیں|Price nahi|No price
+یہ اندازہ ترکیب سے ہے (لکڑی اور دوسرے خرچے شامل نہیں)۔|Ye andaza recipe se hai (lakri aur doosre kharchay shamil nahi).|Estimated from recipes (excludes firewood and other expenses).
+اصل حساب|Asal hisaab|Actual totals
+مد|Had|Head
+رقم|Raqam|Amount
+خام مال|Raw material|Raw material
+نان لاگت|Naan cost|Naan cost
+کرایہ + بجلی|Kiraya + bijli|Rent + electricity
+خالص|Net|Net
+مشورے|Mashwaray|Suggestions
+ترمیم|Edit|Edit
+حذف|Delete|Delete
+صرف مالک محفوظ کر سکتا ہے۔ نئے ریٹ نئے ریکارڈ پر لگتے ہیں۔|Sirf maalik save kar sakta hai. Naye rate naye record par lagte hain.|Only the owner can save. New rates apply to new records.
+: بل اور ادا شدہ رقم|: bill aur ada shuda raqam|: bill and payments
+بجلی کا اصل بل|Asal bijli bill|Actual electricity bill
+بجلی ادا کی|Bijli ada ki|Electricity paid
+کرایہ ادا کیا|Kiraya ada kiya|Rent paid
+ریٹ|Rate|Rates
+ترکیب، 1 یونٹ (اندازہ، اپنے حساب سے بدلیں)|Recipe, 1 unit (andaza, apne hisaab se badlein)|Recipe for 1 unit (estimates, change as needed)
+مصالحہ (روپے)|Masala (Rs)|Masala (Rs)
+مکمل کاروبار|Mukammal karobar|Complete business
+نفع نقصان|Nafa Nuqsan|Profit and Loss
+ڈاؤن لوڈ نہیں ہو سکا۔|Download nahi ho saka.|Download failed.
+یہاں ڈاؤن لوڈ دستیاب نہیں۔|Yahan download available nahi.|Download is not available here.
+ڈاؤن لوڈ|download|download
+سارا ریکارڈ|Sara record|All records
+ڈیٹابیس نہیں ملا۔ سائن اِن کر کے صفحہ دوبارہ کھولیں۔|Database nahi mila. Sign in karke page dobara kholein.|No database. Sign in and reopen the page.
+ڈیٹابیس نہیں ملا۔ سائن اِن کریں۔|Database nahi mila. Sign in karein.|No database. Please sign in.
+محفوظ ہو گیا۔|Save ho gaya.|Saved.
+محفوظ نہیں ہوا: اجازت یا انٹرنیٹ چیک کریں۔|Save nahi hua: ijazat ya internet check karein.|Not saved: check permission or internet.
+پکا حذف؟|Pakka delete?|Confirm delete?
+حذف نہیں ہوا۔|Delete nahi hua.|Not deleted.
+جھلک: ڈیٹا محفوظ نہیں ہو گا۔|Preview: data save nahi hoga.|Preview: data will not be saved.
+ڈیٹا لوڈ نہیں ہوا۔ صفحہ دوبارہ کھولیں۔|Data load nahi hua. Page dobara kholein.|Data did not load. Reopen the page.
+ڈیٹا لوڈ ہو رہا ہے…|Data load ho raha hai…|Loading data…
+دن|Din|Day
+ہفتہ|Hafta|Week
+اس دن کا نقصان|Is din ka nuqsan|Loss for this day
+اس دن کا منافع|Is din ka munafa|Profit for this day
+% پورا ہوا|% poora hua|% covered
+ لکھیں| likhein| entry
+کل روپے|Kul Rs|Total Rs
+دوسرے|Doosre|Other
+منافع (اندازہ)|Munafa (andaza)|Profit (estimate)
+کھاتہ|Khata|Accounts
+روزانہ فروخت|Daily Sales|Daily Sales
+روزانہ خرچہ|Daily Kharcha|Daily Expenses
+لاگت|Product Costing|Product Costing
+ماہانہ خلاصہ|Monthly Summary|Monthly Summary
+خام مال+نان|Raw + naan|Raw + naan
+کرایہ و بل سے پہلے|Kiraye aur bill se pehle|Before rent and bills
+کرایہ+بل حصہ|Kiraya + bill hissa|Rent and bill share
+روزانہ خالص|Rozana net|Daily net
+کرایہ+بجلی|Kiraya + bijli|Rent + electricity
+کل|Total|Total
+ریٹ فی کلو|Rate per KG|Rate per KG
+مصالحہ روپے|Masala Rs|Masala Rs
+قیمت|Price|Price
+اوسط مصالحہ+کیچپ+ردی|Average masala+ketchup+raddi|Avg masala+ketchup+paper
+نقصان|Nuqsan|Loss
+متفرق کی تفصیل|Miscellaneous ki tafseel|Miscellaneous remarks
+دوسرے خرچے کی تفصیل|Doosre kharchay ki tafseel|Other expense remarks
+یہاں لکھیں کہ پیسے کس چیز پر لگے|Yahan likhein ke paise kis cheez par lagay|Write what the money was spent on
+تفصیل|Tafseel|Remarks
+اپنے کاروبار کی کارکردگی ایک نظر میں|Apne karobar ki karkardagi aik nazar mein|Your business performance at a glance
+خرچے کی تقسیم|Kharchay ki taqseem|Expense breakdown
+تاریخ وار|Date war|By date
+ہفتہ وار|Hafta war|Weekly
+ماہانہ|Mahana|Monthly
+۔|.|.
+،|,|,`.split('\n').map(x=>x.split('|')).sort((a,b)=>b[0].length-a[0].length);
+const tr=v=>L==='ur'?String(v):DICT.reduce((t,w)=>t.split(w[0]).join(w[L==='en'?2:1]),String(v));
+let base;
+function chrome(){const rtl=L==='ur',h=document.documentElement;if(!h)return;h.lang=rtl?'ur':'en';h.dir=rtl?'rtl':'ltr';
+ const els=[...document.querySelectorAll('header h1,header p,#per option')];base??=els.map(e=>e.textContent);els.forEach((e,i)=>{const t=tr(base[i]);if(e.tagName==='OPTION')e.textContent=t;else if(e.dataset.t!==t){e.dataset.t=t;e.innerHTML=t.split(' ').map((w,j)=>`<span class="w" style="animation-delay:${(j+i*4)*.25}s">${w}</span>`).join(' ')}});
+ document.querySelectorAll('[data-l]').forEach(b=>b.className=b.dataset.l===L?'on':'')}
+const IC=['M3 3h8v8H3zM13 3h8v5h-8zM13 12h8v9h-8zM3 15h8v6H3z','M4 4h2l2 11h10l2-8H7M9 20h.01M17 20h.01','M3 6h18v12H3zM3 10h18M7 15h3','M4 20V4M4 20h16M7 15l4-5 3 3 5-7','M6 3h12v18H6zM9 8h6M9 12h6M9 16h4','M4 7h16M4 17h16M9 4v6M15 14v6','M12 3v12M7 10l5 5 5-5M4 20h16'];
+const NOTES=[['note_misc','متفرق کی تفصیل'],['note_other','دوسرے خرچے کی تفصیل']];
+const noteOf=x=>NOTES.map(q=>D[x]?.[q[0]]).filter(Boolean).join(' | ').replace(/\s+/g,' ');
+const TABS=['ڈیش بورڈ','فروخت','خرچہ','منافع','ریکارڈ','ترتیبات','رپورٹ'];
+function render(){chrome();dirty={};$('nav').innerHTML=tr(TABS.map((t,i)=>`<button data-t="${i}" class="${i==tab?'on':''}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[i]}"/></svg><span>${t}</span></button>`).join(''));
+ const dt=$('date').value,d=D[dt]||{},l=range(),t=totals(l),m=dt.slice(0,7),mo=M[m]||{};let h='';
+ const save='<div class="row"><button class="go" data-a="save">محفوظ کریں</button></div>';
+ if(tab==0){const a=calc(dt),y=new Date(dt+'T00:00Z');y.setUTCDate(y.getUTCDate()-1);const b=calc(y.toISOString().slice(0,10));
+  const old=$('per').value;$('per').value='m';const mt=totals(range());$('per').value=old;
+  const cash=n(S.opening)+sum(Object.keys(D),x=>calc(x).sales-sum(CASH,([k])=>n(D[x][k]))-sum(BUY,([k])=>n(D[x][k])))-sum(Object.values(M),x=>(x.rentPaid?n(x.rentPaid):0)+(x.billPaid?n(x.billPaid):0));
+  h='<h2>'+(d.r?'اس دن کا حساب':'اس دن کا ریکارڈ ابھی نہیں')+'</h2><div class="grid">'+card('تیاری کی لاگت',rs(a.raw+a.naan))+card('دوسرے خرچے',rs(a.other))+card('پچھلے دن سے فرق',D[y.toISOString().slice(0,10)]?rs(a.net-b.net):'ریکارڈ نہیں',a.net<b.net)+'</div><h2>مہینہ</h2><div class="grid">'+card('فروخت',rs(mt.sales))+card('کل خرچہ',rs(mt.sales-mt.net))+card('خالص منافع',rs(mt.net),mt.net<0)+card('کرایہ',mo.rentPaid?'ادا':'باقی')+card('بجلی',mo.billPaid?'ادا':'باقی')+card('نقد رقم (حساب سے)',rs(cash),cash<0)+'</div>';
+  const wk=x=>{const a=new Date(x+'T00:00Z');a.setUTCDate(a.getUTCDate()-(a.getUTCDay()+6)%7);return a.toISOString().slice(0,10)},G={};
+  Object.keys(D).filter(x=>x<=dt).sort().forEach(x=>{const k=grp=='m'?x.slice(0,7):grp=='w'?wk(x):x;(G[k]??=[]).push(x)});
+  const last=Object.entries(G).slice(-7).map(([k,l])=>{const c=l.map(calc),o={dt:k};['sales','gross','net','raw','naan','other','fix'].forEach(f=>o[f]=sum(c,x=>x[f]));if(grp=='m')o.fix=n(S.rent)+n(M[k]?.bill||S.bill);if(grp=='m')o.net=sum(c,x=>x.gross-x.other)-n(S.rent)-n(M[k]?.bill||S.bill);return o}),mx=Math.max(1,...last.flatMap(x=>[x.sales,x.sales-x.net,Math.abs(x.gross),Math.abs(x.net)]));
+  const key=(c,t)=>`<span><i class="${c}"></i>${t}</span>`,bar=(c,v)=>`<i class="${c}" style="height:${Math.abs(v)/mx*100}%" title="${rs(v)}"></i>`;
+  const hi=Math.max(0,...last.flatMap(x=>[x.sales,x.sales-x.net,x.net])),lo=Math.min(0,...last.map(x=>x.net)),X=i=>last.length>1?10+i*580/(last.length-1):300,Y=v=>10+(hi-v)/((hi-lo)||1)*200;
+  const line=(col,f)=>`<polyline fill="none" stroke="${col}" points="${last.map((x,i)=>X(i)+','+Y(f(x))).join(' ')}"/>`+last.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(f(x))}" r="4" fill="${col}" stroke="none"><title>${rs(f(x))}</title></circle>`).join('');
+  const parts=[['خام مال',t.raw,'#0052CC'],['نان لاگت',t.naan,'#4C9AFF'],['دوسرے خرچے',t.other,'#86B7FF'],['کرایہ + بجلی',t.fix,'#C9DEFF']],all=sum(parts,x=>x[1]);let at=0;
+  const stops=parts.map(x=>{const f=at;at+=all?x[1]/all*100:0;return `${x[2]} ${f}% ${at}%`}).join(',');
+  h+='<h2>آخری 7 ریکارڈ</h2><div class="row">'+[['d','تاریخ وار'],['w','ہفتہ وار'],['m','ماہانہ']].map(([g,n])=>`<button data-g="${g}" class="${g==grp?'on':''}">${n}</button>`).join('')+'</div><div class="duo"><div class="chart" dir="ltr"><div class="legend">'+[['s1','فروخت'],['s2','خرچہ'],['s4','خالص منافع']].map(([c,n])=>`<span><i class="${c}"></i>${n}</span>`).join('')+`</div><svg class="line" viewBox="0 0 600 220" style="width:100%;height:auto;stroke-width:2">${[0,1,2,3,4].map(i=>`<path stroke="#ddd" stroke-width="1" d="M10 ${10+i*50}H590"/>`).join('')}${line('#0052CC',x=>x.sales)}${line('#4C9AFF',x=>x.sales-x.net)}${line('#1E8A55',x=>x.net)}</svg><div class="axis">${last.map(x=>`<span>${x.dt.slice(x.dt.length>7?5:0)}</span>`).join('')}</div></div><div class="chart"><small>خرچے کی تقسیم</small><div class="donut" style="background:${all?`conic-gradient(${stops})`:'#ddd'}"></div>`+parts.map(x=>`<div><span class="legend"><span><i style="background:${x[2]}"></i>${x[0]}: ${rs(x[1])} (${all?Math.round(x[1]/all*100):0}%)</span></span></div>`).join('')+'</div></div>'+table(['تاریخ','فروخت','خرچہ','خام منافع','خالص منافع'],last.map(x=>[x.dt,rs(x.sales),rs(x.sales-x.net),rs(x.gross),rs(x.net)]))}
+ if(tab==0){const a=calc(dt),cost=a.sales-a.net,pct=cost>0?Math.min(100,a.sales/cost*100):0;
+  const kpi=(l,v,note,i,neg)=>`<div class="c"><span class="ic"><svg viewBox="0 0 24 24"><path d="${IC[i]}"/></svg></span><small>${l}</small><b class="${neg?'neg':''}">${rs(v)}</b><small>${note}</small></div>`;
+  h=`<div class="title"><h2>ڈیش بورڈ</h2><small>اپنے کاروبار کی کارکردگی ایک نظر میں</small></div><div class="grid kpis">`+kpi('فروخت',a.sales,dt,1)+kpi('خالص منافع',a.net,`خرچہ ${Math.floor(pct)}% پورا ہوا`,3,a.net<0)+kpi('کل خرچہ',cost,dt,2)+kpi('خام منافع',a.gross,dt,0,a.gross<0)+`</div><div class="quick"><button class="go" data-t="1">فروخت لکھیں</button><button data-t="2">خرچہ لکھیں</button></div>`+h}
+ if(tab==1)h=`<h2>${dt} کی فروخت</h2><div class="grid">${P.map(([k,x,u])=>field('s_'+k,x+' ('+u+')',d['s_'+k])).join('')}</div>${save}`;
+ if(tab==2)h=`<h2>استعمال (کلو)</h2><div class="grid">${RAW.map(([k,x])=>field(k,x,d[k])).join('')}</div><h2>آج کے خرچے (روپے)</h2><div class="grid">${CASH.map(([k,x])=>field(k,x,d[k])).join('')}</div><h2>تفصیل</h2><div class="grid">${NOTES.map(([k,x])=>`<label>${x}<textarea data-k="${k}" rows="3" maxlength="500" dir="auto" placeholder="یہاں لکھیں کہ پیسے کس چیز پر لگے"></textarea></label>`).join('')}</div><h2>خریداری (صرف نقد حساب)</h2><div class="grid">${BUY.map(([k,x])=>field(k,x,d[k])).join('')}</div><p><small>مصالحے، کیچپ اور ردی کی روزانہ اوسط ${rs(avg())} خود لگتی ہے۔</small></p>${save}`;
+ if(tab==3)h='<h2>ہر چیز کا منافع</h2>'+table(['چیز','مقدار','فروخت','لاگت فی یونٹ','منافع فی یونٹ','منافع'],prodRows(l).map(p=>[p.name,p.q+' '+p.u,rs(p.s),p.c.toFixed(1),p.price?p.m.toFixed(1):'قیمت نہیں',p.price?rs(p.pr):'-']))+'<p><small>یہ اندازہ ترکیب سے ہے (لکڑی اور دوسرے خرچے شامل نہیں)۔</small></p><h2>اصل حساب</h2>'+table(['مد','رقم'],[['فروخت',t.sales],['خام مال',t.raw],['نان لاگت',t.naan],['دوسرے خرچے',t.other],['کرایہ + بجلی',t.fix],['خالص',t.net]].map(r=>[r[0],rs(r[1])]))+'<h2>مشورے</h2>'+advice(l,t);
+ if(tab==4)h='<h2>ریکارڈ</h2>'+table(['تاریخ','فروخت','خالص','تفصیل',''],l.map(x=>{const c=calc(x);return[x,rs(c.sales),rs(c.net),`<span class="note" dir="auto" data-n="${x}"></span>`,`<button data-e="${x}">ترمیم</button> <button data-d="${x}">حذف</button>`]}));
+ if(tab==5)h=`<p><small>صرف مالک محفوظ کر سکتا ہے۔ نئے ریٹ نئے ریکارڈ پر لگتے ہیں۔</small></p><h2>${m}: بل اور ادا شدہ رقم</h2><div class="grid">${[['bill','بجلی کا اصل بل'],['billPaid','بجلی ادا کی'],['rentPaid','کرایہ ادا کیا']].map(([k,x])=>field('M'+k,x,mo[k])).join('')}</div><h2>ریٹ</h2><div class="grid">${Object.keys(SL).map(k=>field('S'+k,SL[k],S[k])).join('')}</div><h2>ترکیب، 1 یونٹ (اندازہ، اپنے حساب سے بدلیں)</h2><div class="grid">${Object.keys(DEF).filter(k=>k[0]=='x').map(k=>field('S'+k,k.slice(2).split('_').map(w=>({samosa:'سموسہ',pakora:'پکوڑا',jalebi:'جلیبی',maida:'میدہ',ghee:'گھی',aloo:'آلو',cheeni:'چینی',masalaRs:'مصالحہ (روپے)'})[w]).join(' ')+(k.endsWith('Rs')?'':' (کلو)'),S[k])).join('')}</div>${save}`;
+ if(tab==6)h=`<h2>رپورٹ (اوپر تاریخ اور مدت چنیں)</h2><div class="row"><select id="rt"><option value="all">مکمل کاروبار</option><option value="s">فروخت</option><option value="e">خرچہ</option><option value="p">نفع نقصان</option></select><button class="go" data-a="pdf">PDF ڈاؤن لوڈ</button><button data-a="xl">Excel (سارا ریکارڈ)</button></div>`;
+ $('view').innerHTML=tr(h);
+ $('view').querySelectorAll?.('textarea').forEach(e=>e.value=d[e.dataset.k]||'');$('view').querySelectorAll?.('[data-n]').forEach(e=>e.textContent=noteOf(e.dataset.n));const key=tab+dt+!!D[dt];if(key!==seen){seen=key;animate()}}
+let seen='',grp='d';
+function animate(){const v=$('view');if(!v.classList)return;v.classList.remove('in');void v.offsetWidth;v.classList.add('in');
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ v.querySelectorAll('.c b,.hero b').forEach(el=>{const end=el.textContent,m=end.match(/^\u2066Rs (-?[\d,]+)\u2069$/);if(!m)return;const num=+m[1].replace(/,/g,''),t0=performance.now();
+  const step=t=>{const k=Math.min(1,(t-t0)/700);if(!el.isConnected)return;el.textContent=k<1?rs(num*k):end;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+const say=x=>$('msg').textContent=tr(x);
+async function save(){if(!db)return say('ڈیٹابیس نہیں ملا۔ سائن اِن کر کے صفحہ دوبارہ کھولیں۔');
+ const dt=$('date').value,day={},set={},mon={};for(const k in dirty){const v=dirty[k];if(k[0]=='S')set[k.slice(1)]=n(v);else if(k[0]=='M')mon[k.slice(1)]=n(v);else day[k]=k.startsWith('note_')?String(v).slice(0,500):n(v)}
+ try{if(Object.keys(day).length){const ref=db.doc('days/'+dt),s=await ref.get();if(s.exists)await ref.update(day);else{const r={};['p_samosa','p_pakora','p_jalebi','p_naan','naanCost',...RAW.map(x=>x[0])].forEach(k=>r[k]=S[k]);await ref.set({...day,r})}}
+ if(Object.keys(set).length)await db.doc('config/main').set({...S,...set});
+ if(Object.keys(mon).length){const m=dt.slice(0,7);await db.doc('months/'+m).set({...M[m],...mon})}
+ dirty={};render();say('محفوظ ہو گیا۔')}catch(e){say('محفوظ نہیں ہوا: اجازت یا انٹرنیٹ چیک کریں۔')}}
+async function pdf(){const l=range(),t=totals(l),ty=$('rt').value,rows=[['کاکا سموسہ پوائنٹ'],[`${l[0]||''} : ${l[l.length-1]||''}`]];
+ const add=(head,b)=>rows.push([],head,...b);const f=v=>Math.round(v);
+ if(ty=='all'||ty=='s')add(['تاریخ',...P.map(p=>p[1]),'کل روپے'],l.map(x=>[x,...P.map(p=>n(D[x]['s_'+p[0]])),f(calc(x).sales)]));
+ if(ty=='all'||ty=='e')add(['تاریخ',...RAW.map(r=>r[1]+' کلو'),'خام مال+نان','دوسرے'],l.map(x=>{const c=calc(x);return[x,...RAW.map(r=>n(D[x][r[0]])),f(c.raw+c.naan),f(c.other)]}));
+ if(ty=='all'||ty=='e')add(['تاریخ','تفصیل'],l.flatMap(x=>(noteOf(x).match(/.{1,50}/g)||[]).map((c,i)=>[i?'':x,{raw:c}])));
+ if(ty=='all'||ty=='p'){add(['فروخت','خام مال','نان','دوسرے','کرایہ+بجلی','خالص'],[[t.sales,t.raw,t.naan,t.other,t.fix,t.net].map(f)]);add(['چیز','مقدار','فروخت','لاگت فی یونٹ','منافع (اندازہ)'],prodRows(l).map(p=>[p.name,p.q,f(p.s),p.c.toFixed(1),p.price?f(p.pr):'قیمت نہیں']))}
+ await document.fonts.load("22px 'Noto Nastaliq Urdu'",'کھاتہ');
+ const doc=new jspdf.jsPDF(),c=document.createElement('canvas'),g=c.getContext('2d');c.width=1240;c.height=1754;
+ for(let i=0;i<rows.length;i+=28){if(i)doc.addPage();g.fillStyle='#fff';g.fillRect(0,0,1240,1754);g.fillStyle='#000';g.direction=L==='ur'?'rtl':'ltr';g.textAlign='center';g.font=(L==='ur'?"22px Poppins,'Noto Nastaliq Urdu'":"24px Inter")+",serif";
+  rows.slice(i,i+28).forEach((row,y)=>{const w=1160/(row.length||1);row.forEach((v,x)=>g.fillText(v.raw??tr(v),L==='ur'?1200-w*(x+.5):40+w*(x+.5),80+y*60,w-8))});
+  doc.addImage(c.toDataURL('image/jpeg',.9),'JPEG',0,0,210,297)}
+ give('Kaka Samosa Point Khata.pdf',doc.output('blob'))}
+function xl(){const l=Object.keys(D).sort(),wb=XLSX.utils.book_new(),F=f=>({t:'n',f}),add=(name,rows)=>XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(rows.map(a=>a.map(c=>typeof c==='string'?tr(c):c&&c.raw!==undefined?c.raw:c&&c.f?{...c,f:tr(c.f)}:c))),tr(name)),col=XLSX.utils.encode_col;
+ add('روزانہ فروخت',[['تاریخ',...P.flatMap(p=>[p[1]+' مقدار',p[1]+' قیمت']),'کل'],...l.map((x,i)=>[x,...P.flatMap(p=>[n(D[x]['s_'+p[0]]),rate(D[x],'p_'+p[0])]),F(`B${i+2}*C${i+2}+D${i+2}*E${i+2}+F${i+2}*G${i+2}+H${i+2}*I${i+2}`)])]);
+ add('روزانہ خرچہ',[['تاریخ',...RAW.flatMap(r=>[r[1]+' کلو',r[1]+' ریٹ']),...CASH.map(c=>c[1]),'نان لاگت','اوسط مصالحہ+کیچپ+ردی','خام مال+نان','دوسرے',...NOTES.map(q=>q[1])],...l.map((x,i)=>{const r=i+2;return[x,...RAW.flatMap(a=>[n(D[x][a[0]]),rate(D[x],a[0])]),...CASH.map(c=>n(D[x][c[0]])),n(S.naanSep)?rate(D[x],'naanCost'):0,avg(),F(`B${r}*C${r}+D${r}*E${r}+F${r}*G${r}+H${r}*I${r}+J${r}*K${r}+'روزانہ فروخت'!H${r}*Q${r}`),F(`SUM(L${r}:P${r})+R${r}`),...NOTES.map(q=>({raw:String(D[x][q[0]]||'')}))]})]);
+ add('خام مال',[['چیز','ریٹ فی کلو'],...['ghee','cheeni','maida','aloo','lakri'].map(k=>[SL[k],n(S[k])])]);
+ add('لاگت',[['چیز','میدہ کلو','گھی کلو','آلو کلو','چینی کلو','مصالحہ روپے','لاگت فی یونٹ','قیمت','منافع فی یونٹ'],...P.map(([k,name],i)=>{const r=i+2;return k=='naan'?[name,'','','','','',n(S.naanCost),n(S.p_naan),F(`H${r}-G${r}`)]:[name,...['maida','ghee','aloo','cheeni','masalaRs'].map(f=>n(S['x_'+k+'_'+f])),F(`B${r}*'خام مال'!B4+C${r}*'خام مال'!B2+D${r}*'خام مال'!B5+E${r}*'خام مال'!B3+F${r}`),n(S['p_'+k]),F(`H${r}-G${r}`)]})]);
+ add('نفع نقصان',[['تاریخ','مہینہ','فروخت','خام مال+نان','خام منافع','دوسرے','کرایہ و بل سے پہلے','کرایہ+بل حصہ','روزانہ خالص'],...l.map((x,i)=>{const r=i+2;return[x,x.slice(0,7),F(`'روزانہ فروخت'!J${r}`),F(`'روزانہ خرچہ'!S${r}`),F(`C${r}-D${r}`),F(`'روزانہ خرچہ'!T${r}`),F(`E${r}-F${r}`),calc(x).fix,F(`G${r}-H${r}`)]})]);
+ const s=(c,r)=>F(`SUMIF('نفع نقصان'!B:B,A${r},'نفع نقصان'!${c}:${c})`);
+ add('ماہانہ خلاصہ',[['مہینہ','فروخت','خام مال+نان','دوسرے','کرایہ','بجلی','خالص'],...[...new Set(l.map(x=>x.slice(0,7)))].map((m,i)=>{const r=i+2;return[m,s('C',r),s('D',r),s('F',r),n(S.rent),n(M[m]?.bill||S.bill),F(`B${r}-C${r}-D${r}-E${r}-F${r}`)]})]);
+ wb.Workbook={Views:[{RTL:L==='ur'}]};give('Kaka Samosa Point Khata.xlsx',new Blob([XLSX.write(wb,{type:'array',bookType:'xlsx'})]))}
+async function give(filename,data){if(!dl)return say('یہاں ڈاؤن لوڈ دستیاب نہیں۔');try{await dl.save({filename,data})}catch(e){say('ڈاؤن لوڈ نہیں ہو سکا۔')}}
+document.addEventListener('input',e=>{if(e.target.dataset.k)dirty[e.target.dataset.k]=e.target.value});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+ if(x.g){grp=x.g;render()}
+ else if(x.l){L=x.l;try{localStorage.setItem('lang',L)}catch(e){}const keep={...dirty};say('');render();dirty=keep;for(const k in keep){const i=document.querySelector(`[data-k="${k}"]`);if(i)i.value=keep[k]}}
+ else if(x.t){tab=+x.t;say('');render()}else if(x.e){$('date').value=x.e;tab=2;render()}
+ else if(x.d){if(b.textContent!=tr('پکا حذف؟'))return b.textContent=tr('پکا حذف؟');try{await db.doc('days/'+x.d).delete()}catch(e){say('حذف نہیں ہوا۔')}}
+ else if(x.a=='save')save();else if(x.a=='pdf')pdf();else if(x.a=='xl')xl()});
+$('date').onclick=()=>{try{$('date').showPicker()}catch(e){}};
+$('date').onchange=$('per').onchange=()=>{if($('date').value)render()};
+const redraw=()=>{if(!Object.keys(dirty).length)render()};
+render();
+(async()=>{if(!window.claude){say('جھلک: ڈیٹا محفوظ نہیں ہو گا۔');return}db=await claude.use('db');dl=await claude.use('downloads');
+ if(!db)return say('ڈیٹابیس نہیں ملا۔ سائن اِن کریں۔');const err=()=>say('ڈیٹا لوڈ نہیں ہوا۔ صفحہ دوبارہ کھولیں۔');
+ db.doc('config/main').onSnapshot(s=>{S={...DEF,...(s.exists?s.data():{})};redraw()},err);
+ db.collection('months').onSnapshot(q=>{M={};q.docs.forEach(d=>M[d.id]=d.data());redraw()},err);
+ db.collection('days').onSnapshot(q=>{D={};q.docs.forEach(d=>D[d.id]=d.data());say('');redraw()},err)})();
+</script>
+
+</body></html>
